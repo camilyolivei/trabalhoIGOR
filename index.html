@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fliperama Zone - Diversão que nunca sai de moda!</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header-single-line">
+        <div class="logo">
+            <h1>FLIPERAMA<span>ZONE</span></h1>
+        </div>
+        
+        <div class="header-content" id="headerContent">
+            <nav>
+                <ul>
+                    <li><a href="#" class="active">INÍCIO</a></li>
+                    <li><a href="#">FLIPERAMAS</a></li>
+                </ul>
+            </nav>
+            <div class="search-bar">
+                <input type="text" id="searchInput" placeholder="Buscar fliperama...">
+                <button><i class="fas fa-search"></i></button>
+            </div>
+            <div class="user-actions">
+                <a href="#"><i class="far fa-user"></i> Minha conta</a>
+                <a href="#" class="cart"><i class="fas fa-shopping-cart"></i> Carrinho <span>0</span></a>
+            </div>
+        </div>
+
+        <button class="mobile-menu-btn" id="mobileMenuBtn">
+            <i class="fas fa-bars"></i>
+        </button>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h2>DIVERSÃO QUE<br>NUNCA <span>SAI DE MODA!</span></h2>
+            <p>Os melhores fliperamas para sua casa, comércio ou empresa. Qualidade, nostalgia e diversão garantida!</p>
+            <div class="hero-buttons">
+                <a href="#" class="btn-primary"><i class="fas fa-shopping-cart"></i> VER PRODUTOS</a>
+                <a href="#" class="btn-secondary"><i class="fab fa-whatsapp"></i> FALE CONOSCO</a>
+            </div>
+            <div class="slider-dots">
+                <span class="dot active"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
+        </div>
+        <!-- Imagem da direita removida para destacar o fundo -->
+    </section>
+
+    <section class="features">
+        <div class="feature-item">
+            <i class="fas fa-shield-alt"></i>
+            <div>
+                <h4>COMPRA SEGURA</h4>
+                <p>Ambiente 100% seguro e certificado</p>
+            </div>
+        </div>
+        <div class="feature-item">
+            <i class="fas fa-truck"></i>
+            <div>
+                <h4>ENTREGA RÁPIDA</h4>
+                <p>Enviamos para todo o Brasil</p>
+            </div>
+        </div>
+        <div class="feature-item">
+            <i class="fas fa-award"></i>
+            <div>
+                <h4>GARANTIA</h4>
+                <p>Garantia de até 12 meses em nossos produtos</p>
+            </div>
+        </div>
+        <div class="feature-item">
+            <i class="fas fa-headset"></i>
+            <div>
+                <h4>ATENDIMENTO</h4>
+                <p>Suporte especializado antes e depois da compra</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="products">
+        <div class="section-header">
+            <h3>MAIS VENDIDOS</h3>
+            <a href="#" class="btn-view-all">VER TODOS</a>
+        </div>
+        <div class="product-grid">
+            <div class="product-card">
+                <div class="badge-top">MAIS VENDIDO</div>
+                <img src="assets/PRODUTO1.png" alt="VR Arcade Auto Zone - Gold">
+                <div class="product-info">
+                    <h4>VR Arcade Auto Zone - Gold Edition</h4>
+                    <p class="price">R$ 15.999,90</p>
+                    <p class="installments">12x de R$ 1.333,32 sem juros</p>
+                </div>
+                <button class="add-to-cart"><i class="fas fa-shopping-cart"></i></button>
+            </div>
+            <div class="product-card">
+                <img src="assets/PRODUTO2.png" alt="VR Arcade Auto Zone - Cyan">
+                <div class="product-info">
+                    <h4>VR Arcade Auto Zone - Cyan Edition</h4>
+                    <p class="price">R$ 14.999,90</p>
+                    <p class="installments">12x de R$ 1.249,99 sem juros</p>
+                </div>
+                <button class="add-to-cart"><i class="fas fa-shopping-cart"></i></button>
+            </div>
+            <div class="product-card">
+                <img src="assets/PRODUTO3.png" alt="VR Arcade Auto Zone - Purple">
+                <div class="product-info">
+                    <h4>VR Arcade Auto Zone - Purple Edition</h4>
+                    <p class="price">R$ 14.999,90</p>
+                    <p class="installments">12x de R$ 1.249,99 sem juros</p>
+                </div>
+                <button class="add-to-cart"><i class="fas fa-shopping-cart"></i></button>
+            </div>
+            <div class="product-card">
+                <img src="assets/PRODUTO4.png" alt="VR Arcade Auto Zone - Green">
+                <div class="product-info">
+                    <h4>VR Arcade Auto Zone - Toxic Green</h4>
+                    <p class="price">R$ 14.999,90</p>
+                    <p class="installments">12x de R$ 1.249,99 sem juros</p>
+                </div>
+                <button class="add-to-cart"><i class="fas fa-shopping-cart"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

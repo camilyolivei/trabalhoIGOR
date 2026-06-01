@@ -1,0 +1,259 @@
+:root {
+    --bg-color: #0b0c10;
+    --text-color: #c5c6c7;
+    --primary-color: #66fcf1;
+    --secondary-color: #45a29e;
+    --accent-pink: #ff007f;
+    --accent-purple: #8a2be2;
+    --glass-bg: rgba(17, 25, 40, 0.75);
+    --glass-border: rgba(255, 255, 255, 0.125);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Outfit', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+h1, h2, h3, h4 {
+    font-family: 'Space Grotesk', sans-serif;
+    color: #ffffff;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* --- GLASSMORPHISM UTILITY --- */
+.glass {
+    background: var(--glass-bg);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid var(--glass-border);
+    border-radius: 16px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+}
+
+/* --- SECTION 1: HERO --- */
+.hero {
+    position: relative;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: url('https://images.unsplash.com/photo-1511512578047-dfb367046420?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: linear-gradient(135deg, rgba(11,12,16,0.9) 0%, rgba(138,43,226,0.4) 100%);
+    z-index: 1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 800px;
+    padding: 2rem;
+    animation: fadeIn 1s ease-out;
+}
+
+.glitch {
+    font-size: 4rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    position: relative;
+    color: white;
+    text-shadow: 0 0 10px var(--primary-color), 0 0 20px var(--primary-color);
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: 1.5rem;
+    letter-spacing: 4px;
+    color: var(--primary-color);
+    margin-bottom: 20px;
+}
+
+.description {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+.hero-motive {
+    background: rgba(255, 255, 255, 0.05);
+    border-left: 4px solid var(--accent-pink);
+    padding: 1.5rem;
+    margin-bottom: 40px;
+    text-align: left;
+    border-radius: 0 10px 10px 0;
+    backdrop-filter: blur(5px);
+}
+
+.hero-motive h3 {
+    color: var(--accent-pink);
+    margin-bottom: 10px;
+}
+
+.btn-glow {
+    display: inline-block;
+    padding: 15px 40px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    text-decoration: none;
+    color: var(--bg-color);
+    background: var(--primary-color);
+    border-radius: 30px;
+    box-shadow: 0 0 20px var(--primary-color);
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.btn-glow:hover {
+    box-shadow: 0 0 40px var(--primary-color), 0 0 60px var(--primary-color);
+    transform: translateY(-3px);
+}
+
+/* --- SECTION 2: ADAPTAÇÃO / FEATURES --- */
+.features {
+    padding: 100px 0;
+    background: linear-gradient(to bottom, #0b0c10, #1a1a2e);
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    color: transparent;
+    background: linear-gradient(90deg, var(--primary-color), var(--accent-purple));
+    -webkit-background-clip: text;
+    background-clip: text;
+}
+
+.section-subtitle {
+    text-align: center;
+    font-size: 1.1rem;
+    margin-bottom: 60px;
+    color: var(--text-color);
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.feature-card {
+    padding: 30px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 40px rgba(138, 43, 226, 0.3);
+    border-color: var(--accent-purple);
+}
+
+.icon-wrapper {
+    width: 70px;
+    height: 70px;
+    margin: 0 auto 20px;
+    background: linear-gradient(135deg, var(--accent-purple), var(--accent-pink));
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    color: white;
+    box-shadow: 0 0 20px rgba(255, 0, 127, 0.4);
+}
+
+.feature-card h3 {
+    margin-bottom: 15px;
+    font-size: 1.4rem;
+}
+
+/* --- SECTION 3: PILARES --- */
+.pillars {
+    padding: 100px 0;
+    background: url('https://www.transparenttextures.com/patterns/stardust.png'), #1a1a2e;
+}
+
+.pillars-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+    margin-top: 50px;
+}
+
+.pillar-card {
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.4s ease;
+}
+
+.pillar-card:hover {
+    transform: scale(1.03);
+    border-color: var(--primary-color);
+    box-shadow: 0 0 30px rgba(102, 252, 241, 0.2);
+}
+
+.pillar-img {
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+    border-bottom: 2px solid var(--glass-border);
+}
+
+.pillar-content {
+    padding: 25px;
+    flex-grow: 1;
+}
+
+.pillar-content h3 {
+    color: var(--primary-color);
+    margin-bottom: 15px;
+    font-size: 1.3rem;
+}
+
+/* --- FOOTER --- */
+.footer {
+    background-color: #050505;
+    padding: 30px 0;
+    text-align: center;
+    border-top: 1px solid var(--glass-border);
+}
+
+.footer p {
+    font-weight: 600;
+    letter-spacing: 1px;
+    font-size: 1rem;
+}
+
+/* --- ANIMATIONS & RESPONSIVE --- */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 768px) {
+    .glitch { font-size: 2.5rem; }
+    .subtitle { font-size: 1.1rem; }
+    .section-title { font-size: 2rem; }
+}
